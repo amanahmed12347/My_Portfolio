@@ -31,6 +31,7 @@ I build backend and full-stack projects with Python, Java, and JavaScript. My wo
 | [AI Filler](https://github.com/amanahmed12347/AI-Filler) | Fills supported application fields from a saved profile with user review. | React, Express, MongoDB, Chrome extension, and browser verification with synthetic forms. |
 | [AirScript AI](https://github.com/amanahmed12347/AirScript-AI) | Provides a local-first camera workspace for air-writing development. | Python, Django REST Framework, Channels, MySQL, React, and OpenCV. Includes setup scripts and a local Qwen compatibility test. |
 | [ApplyTrack](https://github.com/amanahmed12347/ApplyTrack) | Tracks applications, interviews, reminders, and résumé versions. | React, Express, MongoDB, a Chrome extension, API health endpoints, and a background worker. |
+| [Wonderly Travel](https://github.com/amanahmed12347/Wonderly-Travel) | A static travel website for exploring destinations and planning trips. | Destination guides and a trip planner. [Live demo](https://wonderly-travel-app-5tj6.vercel.app/). |
 
 ## Development interests
 
