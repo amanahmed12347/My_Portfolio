@@ -1,6 +1,6 @@
 # Hi, I'm @amanahmed12347
 
-I build Java and MERN stack applications, with an interest in backend engineering, full-stack development, REST APIs, and AI-powered document tools.
+I build backend and full-stack projects with Python, Java, and JavaScript. My work includes REST APIs, AI-powered document tools, browser extensions, container packaging, and automated verification.
 
 ![Java](https://img.shields.io/badge/Java-17-ED8B00?logo=openjdk&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
@@ -17,32 +17,20 @@ I build Java and MERN stack applications, with an interest in backend engineerin
 | Area | Technologies and concepts |
 |---|---|
 | Frontend | React, Vite, JavaScript, HTML, CSS, responsive interfaces |
-| Backend | Java, Spring Boot, Node.js, Express, REST APIs, Server-Sent Events |
+| Backend | Python, Django REST Framework, Java, Spring Boot, Node.js, Express, REST APIs, Server-Sent Events |
 | Data and authentication | MongoDB, Mongoose, JWT, BCrypt |
 | AI applications | Retrieval-augmented generation, embeddings, cosine similarity, OpenRouter, PDF processing |
 | Tools and testing | Git, GitHub, Docker configuration, Vitest, Testing Library, Playwright |
 
 ## Featured projects
 
-### DocuMind — MERN Stack RAG
-
-A document Q&A application that retrieves relevant PDF passages and streams context-aware answers with source citations.
-
-- React/Vite frontend and Node.js/Express backend.
-- MongoDB metadata, JWT authentication and BCrypt password hashing.
-- PDF ingestion, custom JSON FileVectorStore and cosine-based semantic retrieval.
-- OpenRouter embeddings and chat generation with REST/SSE integration.
-- Browser conversation history, source disclosures and automated tests.
-
-**Stack:** React · JavaScript · Node.js · Express · MongoDB · Mongoose · OpenRouter · Docker/Render configuration
-
-[View repository](https://github.com/amanahmed12347/DocuMind-MERN-RAG)
-
-### RAG-DocuMind — Original Backend Reference
-
-The original Java-based DocuMind repository, retained as the separate project reference for the MERN migration.
-
-[View repository](https://github.com/amanahmed12347/RAG-DocuMind)
+| Project | What it does | Public stack and engineering highlights |
+|---|---|---|
+| [DocuMind MERN](https://github.com/amanahmed12347/DocuMind-MERN-RAG) | Answers questions about PDFs and shows source passages. | React, Express, MongoDB, OpenRouter, streamed responses, Docker packaging, and automated tests. |
+| [RAG-DocuMind](https://github.com/amanahmed12347/RAG-DocuMind) | Provides a REST API for PDF ingestion and document Q&A. | Java 21, Spring Boot, PDFBox, Qdrant, and Docker Compose for local vector search. |
+| [AI Filler](https://github.com/amanahmed12347/AI-Filler) | Fills supported application fields from a saved profile with user review. | React, Express, MongoDB, Chrome extension, and browser verification with synthetic forms. |
+| [AirScript AI](https://github.com/amanahmed12347/AirScript-AI) | Provides a local-first camera workspace for air-writing development. | Python, Django REST Framework, Channels, MySQL, React, and OpenCV. Includes setup scripts and a local Qwen compatibility test. |
+| [ApplyTrack](https://github.com/amanahmed12347/ApplyTrack) | Tracks applications, interviews, reminders, and résumé versions. | React, Express, MongoDB, a Chrome extension, API health endpoints, and a background worker. |
 
 ## Development interests
 
