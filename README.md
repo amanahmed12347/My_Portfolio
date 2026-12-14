@@ -1,4 +1,4 @@
-# Hi, I'm @amanahmed12347
+# Hi, I'm Aman
 
 I build backend and full-stack projects with Python, Java, and JavaScript. My work includes REST APIs, AI-powered document tools, browser extensions, container packaging, and automated verification.
 
